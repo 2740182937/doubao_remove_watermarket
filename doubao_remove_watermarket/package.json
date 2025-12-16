@@ -1,0 +1,7 @@
+{
+  "name": "ai_tools",
+  "version": "1.0.0",
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  }
+}

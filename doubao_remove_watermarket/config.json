@@ -1,0 +1,30 @@
+{
+  "IMAGE_EXT": ".jpg",
+  "IMAGEX_BASE_URL": "https://imagex.bytedanceapi.com/",
+  "PREPARE_UPLOAD_URL": "https://www.doubao.com/alice/resource/prepare_upload",
+  "TOS_UPLOAD_PREFIX": "https://tos-d-ct-lf.snssdk.com/upload/v1/",
+  "SERVICE_ID": "a9rns2rl98",
+  "X_STORAGE_U": "2628267459757481",
+  "SID_TT": "7add39017d646043b0df1aab63f40b7c",
+  "TTWID": "1%7CKHlsQCUeCbJm7FT13LbhJyEwK2fH6YUfYYtPckOtufE%7C1759210970%7Cfd3b210e96e665b024432ee1bb99db68b92a84c9427fa22974e1df301e6b84f5",
+  "Samantha": {
+    "COMP_URL": "https://www.doubao.com/samantha/chat/completion",
+    "AID": "497858",
+    "DEVICE_ID": "7539861071311259136",
+    "FP": "verify_meqxmnt8_DgZnkpJX_hxUV_4m13_Azoj_GB8VzcEG976o",
+    "PC_VERSION": "2.38.2",
+    "VERSION_CODE": "20800",
+    "WEB_ID": "7540478610394891822",
+    "TEA_UUID": "7540478610394891822",
+    "WEB_TAB_ID": "e176d40c-99ae-4046-840c-c91cb3fc6689",
+    "REGION": "CN",
+    "LANGUAGE": "zh"
+  },
+  "MS_SDK": {
+    "MS_APPID": "497858",
+    "TOKEN_URL": "https://mssdk.bytedance.com/web/r/token",
+    "COMMON_URL": "https://mssdk.bytedance.com/web/common"
+  }
+  ,
+  "PROXIES": null
+}
